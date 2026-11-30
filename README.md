@@ -1,5 +1,7 @@
 # UFC Fight Predictor
 
+![CI](https://github.com/ericiortega/ufc-fight-predictor/actions/workflows/ci.yml/badge.svg)
+
 An end-to-end data science project that predicts UFC fight outcomes and win
 probabilities, then re-ingests results and retrains after each card.
 
